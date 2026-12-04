@@ -19,11 +19,9 @@ export function CreateReporter<
 	M extends Record<string, null | Record<string, unknown>>,
 >(
 	context: RuleContext<keyof M & string, unknown[]>,
-	messages: object & { InferType: M },
 ): (
 	CreateReporter<M>
 ) {
-	void (messages)
 	return (params) => context.report({
 		messageId: params.message as string,
 		node: params.node,
