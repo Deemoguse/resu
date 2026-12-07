@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest'
-import { Flow, Result } from '../../src/namespaces/index'
+import { Flow, Result } from '../../src/barrels'
 import { createDeferred } from './helpers/deferred'
 import { expectErrorResult, expectOkResult, expectResult } from './helpers/result-assertions'
 

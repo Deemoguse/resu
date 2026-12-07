@@ -1,5 +1,5 @@
 import { expectError, expectType } from 'tsd'
-import { Flow, Result, Utils } from '../../src/namespaces/index'
+import { Flow, Result, Utils } from '../../src/barrels'
 
 // Callback and object forms infer the same result in both execution modes.
 {

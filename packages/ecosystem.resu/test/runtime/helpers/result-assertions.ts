@@ -1,10 +1,10 @@
 import { expect, vi } from 'vitest'
-import { ResultIs } from '../../../src/operations/result-is'
-import { ResultIsError } from '../../../src/operations/result-is-error'
-import { ResultIsOk } from '../../../src/operations/result-is-ok'
-import type { ResultAny } from '../../../src/operations/result-any'
-import type { ResultAnyError } from '../../../src/operations/result-any-error'
-import type { ResultAnyOk } from '../../../src/operations/result-any-ok'
+import { ResultIs } from '../../../src/modules/result/operations/result-is'
+import { ResultIsError } from '../../../src/modules/result/operations/result-is-error'
+import { ResultIsOk } from '../../../src/modules/result/operations/result-is-ok'
+import type { ResultAny } from '../../../src/modules/result/operations/result-any'
+import type { ResultAnyError } from '../../../src/modules/result/operations/result-any-error'
+import type { ResultAnyOk } from '../../../src/modules/result/operations/result-any-ok'
 
 export const expectResult = vi.defineHelper((
 	result: unknown,

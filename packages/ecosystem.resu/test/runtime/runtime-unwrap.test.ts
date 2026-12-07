@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest'
-import { Result, Runtime } from '../../src/namespaces/index'
+import { Result, Runtime } from '../../src/barrels'
 import { expectErrorResult, expectResult } from './helpers/result-assertions'
 
 describe('Runtime.Unwrap.Sync', () => {

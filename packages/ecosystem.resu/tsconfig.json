@@ -3,7 +3,4 @@
 	"compilerOptions": {
 		"lib": ["DOM", "ES2022"],
 	},
-	"exclude": [
-		"./src/types.ts"
-	]
 }

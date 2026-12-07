@@ -1,9 +1,9 @@
 import { describe, expect, it, vi } from 'vitest'
-import { Flow, Result } from '../../src/namespaces/index'
-import { Emitter } from '../../src/classes/emitter'
-import { Result as ResultClass } from '../../src/classes/result'
-import { ResultEmitterSubscribe } from '../../src/operations/result-emitter-subscribe'
-import { ResultEmitterUnsubscribe } from '../../src/operations/result-emitter-unsubscribe'
+import { Flow, Result } from '../../src/barrels'
+import { Emitter } from '../../src/modules/result/classes/emitter'
+import { Result as ResultClass } from '../../src/modules/result/classes/result'
+import { ResultEmitterSubscribe } from '../../src/modules/result/operations/result-emitter-subscribe'
+import { ResultEmitterUnsubscribe } from '../../src/modules/result/operations/result-emitter-unsubscribe'
 import { expectOkResult, expectResult } from './helpers/result-assertions'
 
 describe('Result.Emitter subscriptions', () => {

@@ -4,7 +4,12 @@
 		"noEmit": true,
 		"composite": false,
 		"incremental": false,
-		"ignoreDeprecations": "6.0"
+		"ignoreDeprecations": "6.0",
+		"rootDir": "..",
+
+		"paths": {
+			"@/*": ["../src/*"]
+		}
 	},
 	"include": ["../src/**/*.ts", "runtime/**/*.ts"],
 	"exclude": []

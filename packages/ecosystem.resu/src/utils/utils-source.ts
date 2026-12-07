@@ -1,7 +1,7 @@
-import type { Result } from '../classes/result'
-import type { ResultAny } from '../operations/result-any'
-import type { ResultAnyError } from '../operations/result-any-error'
-import type { ResultOkFrom } from '../operations/result-ok-from'
+import type { Result } from '@/modules/result/classes/result'
+import type { ResultAny } from '@/modules/result/operations/result-any'
+import type { ResultAnyError } from '@/modules/result/operations/result-any-error'
+import type { ResultOkFrom } from '@/modules/result/operations/result-ok-from'
 
 /**
  * Flow callback source type accepted before result normalization.

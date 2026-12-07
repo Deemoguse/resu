@@ -1,5 +1,5 @@
 import { expectError, expectType } from 'tsd'
-import { Flow, Result } from '../../src/namespaces/index'
+import { Flow, Result } from '../../src/barrels'
 
 type Ready = Result.Ok<'Ready', number>
 type Other = Result.Ok<'Other', boolean>

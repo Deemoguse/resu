@@ -1,5 +1,5 @@
 import { expectAssignable, expectError, expectNotAssignable, expectType } from 'tsd'
-import { Flow, Result, Utils } from '../../src/namespaces/index'
+import { Flow, Result, Utils } from '../../src/barrels'
 
 // Non-empty arrays and concrete, non-undefined values.
 {

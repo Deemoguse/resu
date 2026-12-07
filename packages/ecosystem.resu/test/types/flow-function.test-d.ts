@@ -1,5 +1,5 @@
 import { expectError, expectType } from 'tsd'
-import { Flow, Result } from '../../src/namespaces/index'
+import { Flow, Result } from '../../src/barrels'
 
 // Arguments: required, optional, rest, and independent sync/async signatures.
 {

@@ -1,12 +1,12 @@
 import { expectAssignable, expectError, expectNotAssignable, expectType } from 'tsd'
-import { Result } from '../../src/namespaces/index'
-import type { ResultExclude } from '../../src/operations/result-exclude'
-import type { ResultExcludeOk } from '../../src/operations/result-exclude-ok'
-import type { ResultExcludeError } from '../../src/operations/result-exclude-error'
-import type { ResultExtract } from '../../src/operations/result-extract'
-import type { ResultExtractOk } from '../../src/operations/result-extract-ok'
-import type { ResultExtractError } from '../../src/operations/result-extract-error'
-import type { Result as ResultClass } from '../../src/classes/result'
+import { Result } from '../../src/barrels'
+import type { ResultExclude } from '../../src/modules/result/operations/result-exclude'
+import type { ResultExcludeOk } from '../../src/modules/result/operations/result-exclude-ok'
+import type { ResultExcludeError } from '../../src/modules/result/operations/result-exclude-error'
+import type { ResultExtract } from '../../src/modules/result/operations/result-extract'
+import type { ResultExtractOk } from '../../src/modules/result/operations/result-extract-ok'
+import type { ResultExtractError } from '../../src/modules/result/operations/result-extract-error'
+import type { Result as ResultClass } from '../../src/modules/result/classes/result'
 
 type Ready = Result.Ok<'Ready', number>
 type Other = Result.Ok<null, boolean>

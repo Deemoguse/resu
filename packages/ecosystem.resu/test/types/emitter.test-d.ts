@@ -1,8 +1,8 @@
 import { expectError, expectType } from 'tsd'
-import { Result } from '../../src/namespaces/index'
-import { Emitter } from '../../src/classes/emitter'
-import { ResultEmitterSubscribe } from '../../src/operations/result-emitter-subscribe'
-import { ResultEmitterUnsubscribe } from '../../src/operations/result-emitter-unsubscribe'
+import { Result } from '../../src/barrels'
+import { Emitter } from '../../src/modules/result/classes/emitter'
+import { ResultEmitterSubscribe } from '../../src/modules/result/operations/result-emitter-subscribe'
+import { ResultEmitterUnsubscribe } from '../../src/modules/result/operations/result-emitter-unsubscribe'
 
 // Subscribers receive any result and an unsubscribe function, with readonly fields.
 {

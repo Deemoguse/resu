@@ -1,5 +1,5 @@
 import { afterEach, vi } from 'vitest'
-import { Emitter } from '../../src/classes/emitter'
+import { Emitter } from '../../src/modules/result/classes/emitter'
 
 // The shared emitter must not carry subscriptions between tests.
 afterEach(() => {
