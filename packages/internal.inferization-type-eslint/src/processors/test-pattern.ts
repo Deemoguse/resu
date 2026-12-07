@@ -1,5 +1,5 @@
 import { AST_NODE_TYPES, TSESTree } from '@typescript-eslint/utils'
-import { Result } from '../utils/result'
+import { Result } from '@/utils/result'
 
 export function testPattern(
 	checkTuple: TSESTree.TSTupleType,

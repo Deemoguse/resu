@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { Result, Utils } from '../../src/namespaces/index'
+import { Result, Utils } from '../../src/barrels'
 import { expectResult } from './helpers/result-assertions'
 
 describe.each([

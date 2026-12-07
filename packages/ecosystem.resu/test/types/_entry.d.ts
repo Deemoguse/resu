@@ -1,1 +1,1 @@
-export * from '../../src/namespaces/index'
+export * from '../../src/barrels'

@@ -1,4 +1,4 @@
-import { Result } from '../utils/result'
+import { Result } from '@/utils/result'
 import { extractId } from './extract-id'
 import { extractParam } from './extract-param'
 import type { TSESTree } from '@typescript-eslint/utils'

@@ -1,5 +1,5 @@
-import { UtilsCreateErrorWith } from '../factories/utils-create-error-with'
-import type { Result } from '../classes/result'
+import { UtilsCreateErrorWith } from './utils-create-error-with'
+import type { Result } from '@/modules/result/classes/result'
 
 /**
  * Error result tagged as `AbortError`.

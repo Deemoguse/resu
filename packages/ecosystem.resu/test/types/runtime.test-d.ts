@@ -1,5 +1,5 @@
 import { expectError, expectType } from 'tsd'
-import { Flow, Result, Runtime } from '../../src/namespaces/index'
+import { Flow, Result, Runtime } from '../../src/barrels'
 
 type Ready = Result.Ok<'Ready', number>
 type Failure = Result.Error<'Failure', string>

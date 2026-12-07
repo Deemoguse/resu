@@ -16,9 +16,8 @@
 		"erasableSyntaxOnly": true,
 		"noUncheckedIndexedAccess": true,
 
-		"ignoreDeprecations": "6.0",
-		"baseUrl": "${configDir}",
-		"paths": { "@/*": ["./*"] }
+		"rootDir": "${configDir}",
+		"paths": { "@/*": ["${configDir}/src/*"] }
 	},
 
 	"include": ["${configDir}/src"],

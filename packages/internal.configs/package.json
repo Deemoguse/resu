@@ -5,6 +5,7 @@
 	"version": "1.0.0",
 	"exports": {
 		"./base/ts": "./base/tsconfig.json",
+		"./base/ts/node": "./base/tsconfig.node.json",
 		"./base/eslint": "./base/eslint.config.js",
 		"./base/tsdown": "./base/tsdown.config.js"
 	},

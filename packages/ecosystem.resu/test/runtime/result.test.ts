@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { Result } from '../../src/namespaces/index'
+import { Result } from '../../src/barrels'
 import { expectResult } from './helpers/result-assertions'
 
 const constructors = [

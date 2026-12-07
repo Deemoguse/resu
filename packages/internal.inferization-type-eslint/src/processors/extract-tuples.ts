@@ -1,4 +1,4 @@
-import { Result } from '../utils/result'
+import { Result } from '@/utils/result'
 import { AST_NODE_TYPES, TSESTree } from '@typescript-eslint/utils'
 
 export function extractTuples(
